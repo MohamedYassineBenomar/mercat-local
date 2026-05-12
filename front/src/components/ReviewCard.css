@@ -1,0 +1,26 @@
+/* Estils del component ReviewCard */
+.review-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  margin-bottom: 12px;
+  border-left: 3px solid #2d6a4f;
+}
+
+.review-stars {
+  color: #d4a017;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.review-comment {
+  color: #444;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.review-date {
+  color: #999;
+  font-size: 0.8rem;
+}

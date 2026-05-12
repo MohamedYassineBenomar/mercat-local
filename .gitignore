@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pyc
+.env
+venv/
+.venv/
+
+# Django
+db.sqlite3
+back/db.sqlite3
+back/staticfiles/
+back/media/
+
+# Node
+front/node_modules/
+front/build/
+front/.env
+front/.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PostgreSQL
+pgdata/
+
+# Vercel
+.vercel
+
+# Railway
+.railway
